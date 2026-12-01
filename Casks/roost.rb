@@ -1,6 +1,6 @@
 cask "roost" do
-  version "1.2.0"
-  sha256 "c234f57d95891e1ac519a75cd9e656ed741fed9e0eeaa9cfd68e0d13c58a76a2"
+  version "1.3.0"
+  sha256 "f9619317a14c2406facebf0194958eff94f118f92d8b66651b643e124c764037"
 
   url "https://github.com/letoan1/notch-app/releases/download/v#{version}/Roost-#{version}.dmg"
   name "Roost"
@@ -17,6 +17,7 @@ cask "roost" do
   depends_on macos: :sonoma
 
   app "Roost.app"
+  binary "#{appdir}/Roost.app/Contents/MacOS/roost-hook", target: "roost"
 
   # Roost is not notarized: clear the quarantine flag so the first launch is not blocked by Gatekeeper.
   postflight_steps do
