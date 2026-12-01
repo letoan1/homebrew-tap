@@ -1,6 +1,6 @@
 cask "roost" do
-  version "1.3.0"
-  sha256 "f9619317a14c2406facebf0194958eff94f118f92d8b66651b643e124c764037"
+  version "1.3.1"
+  sha256 "1f925308f08467d3036ab2b3b235752085a62c2f59dd16ecd9b4b22500aa70f3"
 
   url "https://github.com/letoan1/notch-app/releases/download/v#{version}/Roost-#{version}.dmg"
   name "Roost"
